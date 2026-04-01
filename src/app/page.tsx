@@ -134,7 +134,7 @@ export default function LandingPage() {
           handle: "@sarahm",
           testimonial: "Fixed my flat in under 10 minutes. Absolute life saver on my way to work!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/glad-brunette-young-woman-smiles-happily-keeps-thumbs-up-shows-approval-sign-satisfied-with-service-good-feedback-says-its-excellent-dressed-casual-pink-t-shirt-isolated-white-background_273609-61011.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/glad-brunette-young-woman-smiles-happily-keeps-thumbs-up-shows-approval-sign-satisfied-with-service-good-feedback-says-its-excellent-dressed-casual-pink-t-shirt-isolated-white-background_273609-61011.jpg?_wi=1",
         },
         {
           id: "t2",
@@ -166,7 +166,7 @@ export default function LandingPage() {
           handle: "@mgarcia",
           testimonial: "Came right to my apartment. Could not have asked for better service.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/glad-brunette-young-woman-smiles-happily-keeps-thumbs-up-shows-approval-sign-satisfied-with-service-good-feedback-says-its-excellent-dressed-casual-pink-t-shirt-isolated-white-background_273609-61011.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/glad-brunette-young-woman-smiles-happily-keeps-thumbs-up-shows-approval-sign-satisfied-with-service-good-feedback-says-its-excellent-dressed-casual-pink-t-shirt-isolated-white-background_273609-61011.jpg?_wi=2",
         },
       ]}
       showRating={true}
